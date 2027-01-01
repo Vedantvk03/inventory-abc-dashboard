@@ -4,7 +4,7 @@ An automated inventory analytics project built around one Excel workbook. Its fo
 and inventory calculations (EOQ, safety stock, reorder point, inventory status), and every number on the web
 dashboard is the result of one of those formulas.
 
-**Live dashboard:** https://abeey04.github.io/inventory-abc-dashboard/
+**Live dashboard:** https://vedantvk03.github.io/inventory-abc-dashboard/
 
 ```
 data/raw/inventory_raw.xlsx ──(import, only when it changes)──► data/Inventory_Analysis.xlsx  (master, ~2,500 formulas)
